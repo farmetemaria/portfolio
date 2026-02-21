@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria de Nazaré | Desenvolvedora de Software Júnior</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="#inicio" class="logo">Maria</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <div class="hero-photo-wrap">
+          <img src="assets/foto.jpg" alt="Maria de Nazaré" class="hero-photo" onerror="if(this.src.indexOf('foto.png')=== -1){ this.src='assets/foto.png'; } else { this.style.display='none'; this.nextElementSibling.style.display='flex'; }">
+          <div class="hero-photo-placeholder" style="display: none;" aria-hidden="true">M</div>
+        </div>
+        <h1 class="hero-title">Maria de Nazaré Pinheiro Teles</h1>
+        <p class="hero-role">Desenvolvedora de Software Júnior</p>
+        <p class="hero-location">Florianópolis, SC</p>
+        <div class="hero-contacts">
+          <a href="https://wa.me/5548992087974" class="btn btn-primary">(48) 99208-7974</a>
+          <a href="mailto:farmetemaria@gmail.com" class="btn btn-secondary">farmetemaria@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section sobre">
+      <div class="container">
+        <h2 class="section-title">Sobre</h2>
+        <div class="sobre-text">
+          <p>Formada no curso de Operador de Caixa e Informática, tenho me dedicado à área de tecnologia com foco em desenvolvimento de software. Resido em Florianópolis, Santa Catarina, onde atuo como Desenvolvedora de Software Júnior.</p>
+          <p>Minha trajetória combina experiência em atendimento e operações com a paixão por criar soluções digitais. Busco evoluir constantemente em front-end e back-end, aplicando HTML, CSS, JavaScript e Node.js nos projetos em que participo.</p>
+          <p>Tenho interesse em entregar interfaces claras e funcionais e em contribuir para sistemas organizados e fáceis de manter. O portfólio abaixo reúne projetos desenvolvidos ao longo da formação, demonstrando as competências técnicas e a vontade de crescer na área de TI.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section habilidades">
+      <div class="container">
+        <h2 class="section-title">Habilidades</h2>
+        <h3 class="subsection-title">Técnicas</h3>
+        <div class="badges">
+          <span class="badge">HTML</span>
+          <span class="badge">CSS</span>
+          <span class="badge">JavaScript</span>
+          <span class="badge">Node.js</span>
+          <span class="badge">Express</span>
+          <span class="badge">MySQL</span>
+          <span class="badge">Arquitetura MVC</span>
+        </div>
+        <h3 class="subsection-title">Comportamentais</h3>
+        <ul class="lista-comportamental">
+          <li>Organização e foco em prazos</li>
+          <li>Disposição para aprender e evoluir</li>
+          <li>Trabalho em equipe e comunicação</li>
+          <li>Responsabilidade e comprometimento</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projetos" class="section projetos">
+      <div class="container">
+        <h2 class="section-title">Projetos</h2>
+        <div class="projetos-grid">
+          <article class="card">
+            <div class="card-icon"><img src="assets/icons/calculadora.svg" alt="" width="48" height="48"></div>
+            <span class="card-tipo card-tipo-frontend">Frontend</span>
+            <h3 class="card-title">Calculadora Básica</h3>
+            <p class="card-desc">Calculadora com operações de soma, subtração, multiplicação e divisão, desenvolvida com interface responsiva.</p>
+            <div class="card-tech">HTML, CSS, JavaScript</div>
+            <a href="#" class="card-link">Ver projeto</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><img src="assets/icons/lista.svg" alt="" width="48" height="48"></div>
+            <span class="card-tipo card-tipo-frontend">Frontend</span>
+            <h3 class="card-title">Lista de Compras</h3>
+            <p class="card-desc">Aplicação para gerenciar itens da lista de compras com adição, remoção e marcação de concluídos.</p>
+            <div class="card-tech">HTML, CSS, JavaScript</div>
+            <a href="#" class="card-link">Ver projeto</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><img src="assets/icons/imposto.svg" alt="" width="48" height="48"></div>
+            <span class="card-tipo card-tipo-backend">Backend</span>
+            <h3 class="card-title">Calculadora de Impostos</h3>
+            <p class="card-desc">Sistema para cálculo de impostos com regras de negócio no servidor, usando Node.js e Express.</p>
+            <div class="card-tech">Node.js, Express, MySQL</div>
+            <a href="#" class="card-link">Ver projeto</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><img src="assets/icons/alunos.svg" alt="" width="48" height="48"></div>
+            <span class="card-tipo card-tipo-frontend">Frontend</span>
+            <h3 class="card-title">Busca de Alunos da Turma</h3>
+            <p class="card-desc">Interface para buscar e filtrar alunos de uma turma, exibindo dados de forma organizada.</p>
+            <div class="card-tech">HTML, CSS, JavaScript</div>
+            <a href="#" class="card-link">Ver projeto</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><img src="assets/icons/carro.svg" alt="" width="48" height="48"></div>
+            <span class="card-tipo card-tipo-frontend">Frontend</span>
+            <h3 class="card-title">Busca de Carros</h3>
+            <p class="card-desc">Página de busca e listagem de veículos com filtros e exibição em cards.</p>
+            <div class="card-tech">HTML, CSS, JavaScript</div>
+            <a href="#" class="card-link">Ver projeto</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><img src="assets/icons/notas.svg" alt="" width="48" height="48"></div>
+            <span class="card-tipo card-tipo-frontend">Frontend</span>
+            <h3 class="card-title">Verificador de Notas de Alunos</h3>
+            <p class="card-desc">Ferramenta para verificar e exibir notas dos alunos, com indicação de aprovação ou reprovação.</p>
+            <div class="card-tech">HTML, CSS, JavaScript</div>
+            <a href="#" class="card-link">Ver projeto</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><img src="assets/icons/portfolio.svg" alt="" width="48" height="48"></div>
+            <span class="card-tipo card-tipo-frontend">Frontend</span>
+            <h3 class="card-title">Portfólio Básico</h3>
+            <p class="card-desc">Primeira versão do portfólio pessoal com apresentação e links para projetos.</p>
+            <div class="card-tech">HTML, CSS, JavaScript</div>
+            <a href="#" class="card-link">Ver projeto</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contato">
+      <div class="container">
+        <h2 class="section-title">Contato</h2>
+        <p class="contato-text">Entre em contato por telefone ou e-mail.</p>
+        <div class="contato-links">
+          <a href="https://wa.me/5548992087974" class="btn btn-primary">(48) 99208-7974</a>
+          <a href="mailto:farmetemaria@gmail.com" class="btn btn-secondary">farmetemaria@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Maria de Nazaré Pinheiro Teles &middot; Florianópolis, SC</p>
+      <p><a href="https://wa.me/5548992087974">(48) 99208-7974</a> &middot; <a href="mailto:farmetemaria@gmail.com">farmetemaria@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
